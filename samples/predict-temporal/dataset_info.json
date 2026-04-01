@@ -1,0 +1,15 @@
+{
+  "description": "Predict temporal crack segmentation dataset",
+  "input": {
+    "time_steps": 16,
+    "range": "0-15",
+    "shape": "(16, H, W, C)"
+  },
+  "output": {
+    "time_steps": 4,
+    "range": "16-19",
+    "shape": "(4, H, W, 1)"
+  },
+  "total_samples": 1356,
+  "source": "multi-temporal dataset"
+}

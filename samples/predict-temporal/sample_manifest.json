@@ -1,0 +1,24 @@
+{
+  "dataset": "Predict temporal crack segmentation dataset",
+  "original_total_samples": 1356,
+  "sample_count": 16,
+  "selection_method": "uniform coverage across full index range",
+  "selected_indices": [
+    0,
+    90,
+    181,
+    271,
+    361,
+    452,
+    542,
+    632,
+    723,
+    813,
+    903,
+    994,
+    1084,
+    1174,
+    1265,
+    1355
+  ]
+}
